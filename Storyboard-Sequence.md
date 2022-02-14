@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W22T13/inquiry/blob/main/InQuiRy%20Storyboard%20sequence.png)
