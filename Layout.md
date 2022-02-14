@@ -1,0 +1,1 @@
+[Layout](https://github.com/CMPUT301W22T13/inquiry/blob/main/Inquiry%20Layout.pdf)
