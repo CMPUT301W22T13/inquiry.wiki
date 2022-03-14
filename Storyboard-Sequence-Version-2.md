@@ -1,1 +1,1 @@
-Storyboard Sequence Project Part 3
+![](https://github.com/CMPUT301W22T13/inquiry/blob/main/StoryboardSequence_v2.png)
