@@ -1,1 +1,1 @@
-Layout Project Part 3
+[Layout](https://github.com/CMPUT301W22T13/inquiry/blob/main/Layout_v2.pdf)
