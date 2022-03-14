@@ -33,12 +33,12 @@ Meeting with TA
 
 # March 9th 
 Meeting to discuss final steps for Halfway checkpoint and rearranging user story assignment. 
-Meeting minutes : 60 minutes  
+Meeting minutes: 60 minutes  
 Assigned Tasks and User Stories:   
 elskhn: Get all of the players' QR codes as a collection, US 01.01.01  
 
 Completed Tasks: Bottom navigation changed.  
-Completed User Stories: US 01.01.01, US 04.01.01, US 04.02.01, US 04.03.01  
+Completed User Stories: US 01.01.01, US 04.01.01, US 04.02.01, US 04.03.01, US 02.07.01,US 08.03.01 , US 08.02.01, US 08.01.01,US 06.01.01, US 05.01.01, US 04.03.01, US 04.02.01, US 04.01.01, US 02.04.01, 02.02.01, 01.07.01, 01.02.01,01.01.01
 
 #March 16th 
 Meeting with TA and demo.
