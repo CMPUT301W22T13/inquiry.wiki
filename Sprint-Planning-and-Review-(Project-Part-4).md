@@ -27,7 +27,7 @@ Completed User Stories: US 01.03.01, US 06.01.01
 Meeting with TA 
 
 # March 30th
-Meeting to plan final changes.
+Meeting to plan final changes.  
 Meeting minutes: 32 minutes  
 
 Completed User Stories: US 09.04.01, US 09.03.01  
@@ -36,7 +36,7 @@ Completed User Stories: US 09.04.01, US 09.03.01
 Draft demo to TA 
 
 # April 3rd 
-Meeting to assign final tasks. 
+Meeting to assign final tasks.   
 Meeting minutes: 40 minutes 
 
 Complete user stories : US 02.03.01, US 01.03.01 , US 02.05.01, US 02.06.01, US 09.01.01 ,  US 06.01.01  
