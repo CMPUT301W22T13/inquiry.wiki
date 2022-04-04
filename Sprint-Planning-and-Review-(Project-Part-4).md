@@ -39,8 +39,7 @@ Draft demo to TA
 Meeting to assign final tasks.   
 Meeting minutes: 40 minutes 
 
-Complete user stories : US 02.03.01, US 01.03.01 , US 02.05.01, US 02.06.01, US 09.01.01 ,  US 06.01.01  
-
+Complete user stories : US 02.03.01, US 01.03.01 , US 02.05.01, US 02.06.01, US 09.01.01 ,  US 06.01.01, US 02.01.01, US 03.01.01, US 03.02.01
 
 
 
