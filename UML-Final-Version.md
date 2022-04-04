@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301W22T13/inquiry/blob/main/InQuiRy_UML_Final.png)
