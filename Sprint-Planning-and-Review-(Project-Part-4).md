@@ -35,7 +35,7 @@ Completed User Stories: US 09.04.01, US 09.03.01
 # April 3rd 
 Draft demo to TA 
 
-#April 3rd 
+# April 3rd 
 Meeting to assign final tasks. 
 Meeting minutes: 40 minutes 
 
